@@ -1,0 +1,81 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "on-background": "#2e342d",
+        "inverse-surface": "#0d0f0c",
+        "surface-container": "#ecefe7",
+        "surface-tint": "#77574d",
+        "on-secondary": "#fff7f5",
+        "primary": "#77574d",
+        "surface-container-highest": "#dee4da",
+        "error-dim": "#4e0309",
+        "background": "#fafaf5",
+        "on-secondary-fixed": "#453e3b",
+        "surface-container-lowest": "#ffffff",
+        "outline-variant": "#aeb4aa",
+        "error": "#9f403d",
+        "surface-container-high": "#e5eae0",
+        "tertiary-fixed-dim": "#ebcec4",
+        "primary-fixed": "#ffdbd0",
+        "primary-container": "#ffdbd0",
+        "on-tertiary-container": "#624d45",
+        "on-error": "#fff7f6",
+        "on-secondary-container": "#58504d",
+        "primary-dim": "#6a4b42",
+        "outline": "#767c74",
+        "error-container": "#fe8983",
+        "on-error-container": "#752121",
+        "surface-container-low": "#f3f4ee",
+        "tertiary": "#705a52",
+        "secondary-fixed": "#ece0dc",
+        "on-tertiary-fixed": "#4e3b34",
+        "on-surface-variant": "#5b6159",
+        "surface-bright": "#fafaf5",
+        "tertiary-fixed": "#fadcd2",
+        "on-tertiary": "#fff7f5",
+        "tertiary-dim": "#634e47",
+        "secondary-dim": "#59524f",
+        "secondary-fixed-dim": "#ddd2ce",
+        "secondary-container": "#ece0dc",
+        "on-primary-fixed": "#553930",
+        "on-primary-container": "#694b41",
+        "inverse-primary": "#fed3c7",
+        "surface-dim": "#d5dcd0",
+        "on-primary": "#fff6f3",
+        "secondary": "#655d5a",
+        "primary-fixed-dim": "#f5cbbf",
+        "on-tertiary-fixed-variant": "#6c574f",
+        "surface": "#fafaf5",
+        "tertiary-container": "#fadcd2",
+        "on-primary-fixed-variant": "#74544a",
+        "surface-variant": "#dee4da",
+        "on-surface": "#2e342d",
+        "inverse-on-surface": "#9c9d99",
+        "on-secondary-fixed-variant": "#625a57"
+      },
+      borderRadius: {
+        DEFAULT: "0.25rem",
+        lg: "0.5rem",
+        xl: "0.75rem",
+        full: "9999px"
+      },
+      fontFamily: {
+        headline: ["Noto Serif"],
+        body: ["Manrope"],
+        label: ["Manrope"],
+        serif: ["Noto Serif"]
+      }
+    },
+  },
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/container-queries')
+  ],
+}
